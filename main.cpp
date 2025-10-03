@@ -16,10 +16,8 @@ auto main() -> int {
 string reverse_str (string str) {
     size_t str_size {size(str)};
     string result {str};
-    for (size_t i {0};i<str_size;i++) {
-        for (size_t j {str_size};j>0;j--) {
-            result[i] = str[j];
-        }
+    for (size_t i{0},j{str_size};i<str_size && j>-1;i++,j--) {
+        result[i] = str[j];
     }
     return result;
 }
